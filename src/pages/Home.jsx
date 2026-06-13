@@ -7,6 +7,7 @@ import TechStack from '../components/sections/TechStack';
 import About from '../components/sections/About';
 import WhyChooseUs from '../components/sections/WhyChooseUs';
 import FAQ from '../components/sections/FAQ';
+import Contact from '../components/sections/Contact';
 import CTA from '../components/sections/CTA';
 
 const Home = () => {
@@ -20,6 +21,7 @@ const Home = () => {
       <About />
       <WhyChooseUs />
       <FAQ />
+      <Contact />
       <CTA />
     </>
   );
