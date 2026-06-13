@@ -30,7 +30,7 @@ const CTA = () => {
 
               <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <a
-                  href="mailto:hello@logicpalette.dev"
+                  href="mailto:arsalantech277@gmail.com"
                   className="group inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-electric to-cyan-soft px-7 py-3.5 text-sm font-bold text-ink shadow-lg shadow-electric/25 transition hover:shadow-cyan-soft/30 sm:w-auto"
                 >
                   Discuss your project
@@ -47,7 +47,7 @@ const CTA = () => {
 
               <div className="mt-8 flex items-center justify-center gap-2 font-mono text-sm text-slate-500">
                 <Mail className="h-4 w-4" />
-                hello@logicpalette.dev
+                arsalantech277@gmail.com
               </div>
             </div>
           </div>

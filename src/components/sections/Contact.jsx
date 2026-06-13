@@ -186,7 +186,7 @@ const Contact = () => {
 
               <span className="inline-flex items-center gap-2 font-mono text-sm text-slate-500">
                 <Mail className="h-4 w-4" />
-                hello@logicpalette.dev
+                arsalantech277@gmail.com
               </span>
             </div>
 
